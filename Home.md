@@ -10,18 +10,18 @@ Due to its underlying core data model C2CAMP fully supports the FAIR principles 
 Which are the types of participation?
 -------------------------------------
 Currently, C2CAMP is discussing different types of engagement and commitment. We envisage three levels of engagement:
-•	actively contributing and invited advising members
-•	members interested to participate in discussions
-•	just interested to read
+- actively contributing and invited advising members
+- members interested to participate in discussions
+- just interested to read
 
 Of greatest relevance is active participation in developing running code of components that can play a role in the evolving domain of registered Digital Objects. Others may be interested in discussions about the basic DO concept and its implications. They may also want to contribute to the ongoing work with their data organisations used etc. For this purpose about 100 European experts from the data domain recently joined the EUDOn proposal to the EC and thus indicated their interest. A third group may just be interested to read papers and other documents.
 
 What are the activities?
 ------------------------
-The activities can be characterised by ? layers:
-•	Part of the discussions focus on analysing existing data organisations applied by the various data communities to understand the needs.
-•	A second part is focusing on identifying and specifying components to contribute to the evolving DO based infrastructure testbed.
-•	Some partners already started to develop code and interact about details.
+The activities can be characterised by 3 layers:
+- Part of the discussions focus on analysing existing data organisations applied by the various data communities to understand the needs.
+- A second part is focusing on identifying and specifying components to contribute to the evolving DO based infrastructure testbed.
+- Some partners already started to develop code and interact about details.
 
 In addition, RDA (http://rd-alliance.org) is used to advance specifications of components and their interfaces. C2CAMP is an implementation network in the GO FAIR (https://www.go-fair.org/) initiative to synchronise its work with other developers working on FAIR compliant infrastructures and services.
 
