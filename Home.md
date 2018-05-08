@@ -46,7 +46,7 @@ More detailed documents and specifications are being developed by the C2CAMP col
 What are the members?
 ---------------------
 It includes currently 20 interested institutes including scientific communities engaged in Research Infrastructure Building, large data and HPC centers, IT centers and infrastructure service providers. It is open to include more engaged partners. The current members are: 
-Ari Asmi, Werner Kutsch, Margareta Hellström (ICOS), Jonathan Clark, Paul Jessop (DOI Foundation), Dimitris Koureas (DISSCO, Naturalis), Leif Laaksonen, Per Öster (CSC), Larry Lannom (CNRI), Michael Lautenschlager, Tobias Weigel (ENES, DKRZ), Thomas Lippert, Daniel Mallmann (FZ Jülich), Colin Mc Murtrie, Thomas Schulthess (SCSC), Eric Nienhouse (NCAR), Mark Parssons (DCO, RPI), Robert Quick (Indiana Univ), Raphael Ritz, Peter Wittenburg (MPCDF), Koenraad de Smedt, Dieter van Uytvanck (CLARIN), Anwar Vahed (Dirisa), Tian Ye (CNIC CAS), Ulrich Schwardtmann (GWDG), Nikolay A. Skvortsov (RAS), Andrew Treloar (ANDS) 
+Ari Asmi, Werner Kutsch, Margareta Hellström (ICOS), Jonathan Clark, Paul Jessop (DOI Foundation), Dimitris Koureas (DISSCO, Naturalis), Leif Laaksonen, Per Öster (CSC), Larry Lannom (CNRI), Michael Lautenschlager, Tobias Weigel (ENES, DKRZ), Thomas Lippert, Daniel Mallmann (FZ Jülich), Colin Mc Murtrie, Thomas Schulthess (SCSC), Eric Nienhouse (NCAR), Mark Parssons (DCO, RPI), Robert Quick (Indiana Univ), Raphael Ritz, Peter Wittenburg (MPCDF), Koenraad de Smedt, Dieter van Uytvanck (CLARIN), Anwar Vahed (Dirisa), Tian Ye (CNIC CAS), Ulrich Schwardtmann (GWDG), Nikolay A. Skvortsov (RAS), Andrew Treloar (ANDS), George Strawn (BRDI)
 
 Who are the contacts?
 ---------------------
