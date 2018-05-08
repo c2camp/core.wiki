@@ -10,7 +10,7 @@ Due to its underlying core data model C2CAMP fully supports the FAIR principles 
 Which are the types of participation?
 -------------------------------------
 Currently, C2CAMP is discussing different types of engagement and commitment. We envisage three levels of engagement:
-•	actively contributing members
+•	actively contributing and invited advising members
 •	members interested to participate in discussions
 •	just interested to read
 
